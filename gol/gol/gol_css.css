@@ -1,0 +1,101 @@
+/* ===== ZÁKLAD ===== */
+body {
+  margin: 0;
+  background: radial-gradient(#050505, #000);
+  color: #facc15;
+  font-family: 'Press Start 2P', monospace;
+  text-align: center;
+  padding: 20px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* ===== OVLÁDÁNÍ ===== */
+#controls {
+  margin: 20px 0;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 16px;
+  background: #222;
+  color: #facc15;
+  border: 1px solid #facc15;
+  cursor: pointer;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+}
+
+button:hover {
+  background: #facc15;
+  color: black;
+}
+
+/* ===== GRID ===== */
+#grid {
+  display: grid;
+  grid-template-columns: repeat(50, 14px);
+  grid-template-rows: repeat(30, 14px);
+  gap: 1px;
+  margin: 0 auto;
+  width: max-content;
+  background: #222;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.cell {
+  width: 14px;
+  height: 14px;
+  background: #111;
+  cursor: pointer;
+}
+
+.cell.alive {
+  background: #facc15;
+}
+
+/* ===== SLIDER ===== */
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 200px;
+  height: 6px;
+  background: #555;
+  border-radius: 5px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #facc15;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* ===== HVĚZDY ===== */
+#stars {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  background: #facc15;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+/* ===== TEXT ===== */
+h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  text-shadow: 3px 3px 0 #000;
+}
+
+p, label {
+  font-size: 10px;
+}
